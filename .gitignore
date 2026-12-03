@@ -1,0 +1,27 @@
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and generated files
+**/vendor/
+**/node_modules/
+**/public/build/
+**/public/hot/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local AI development-assistant files
+**/.agents/
+**/.codex/
